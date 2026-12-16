@@ -1,6 +1,9 @@
 # SolidWorks lock files (they contain the user's name)
 ~$*
 
-# Supplier CAD must not be republished here; see THIRD_PARTY_NOTICES.md
+# Supplier CAD, and the assembly that embeds it: keep locally, do not publish.
+# See THIRD_PARTY_NOTICES.md
 *[0-9][0-9][0-9][0-9][0-9]A[0-9][0-9][0-9]*.SLDPRT
 *[0-9][0-9][0-9][0-9][0-9]A[0-9][0-9][0-9]*.sldprt
+HondatoTeslaAdapter.SLDASM
+V1.1M8 nut with flange.SLDPRT
